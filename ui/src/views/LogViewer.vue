@@ -76,5 +76,14 @@ const enableAutoScrollLabel = computed(() =>
       </VButton>
     </template>
   </VPageHeader>
-  <div id="container" style="height: 100%; border-top: 1px solid #eee" ref="container"></div>
+  <div id="container" class="log-viewer-container" ref="container"></div>
 </template>
+
+<style scoped>
+.log-viewer-container {
+  box-sizing: border-box;
+  height: 100%;
+  border-top: 1px solid var(--ui-color-border);
+  background-color: var(--ui-color-surface);
+}
+</style>
