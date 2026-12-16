@@ -80,10 +80,12 @@ const enableAutoScrollLabel = computed(() =>
 </template>
 
 <style scoped>
-.log-viewer-container {
-  box-sizing: border-box;
-  height: 100%;
-  border-top: 1px solid var(--ui-color-border);
-  background-color: var(--ui-color-surface);
+@layer halo-plugins.log-viewer {
+  .log-viewer-container {
+    box-sizing: border-box;
+    height: 100%;
+    border-top: 1px solid var(--ui-color-border);
+    background-color: var(--ui-color-surface);
+  }
 }
 </style>
