@@ -60,12 +60,12 @@ const enableAutoScrollLabel = computed(() =>
     </template>
     <template #actions>
       <Transition name="fade">
-        <VStatusDot v-show="isFetching" state="warning" />
+        <VStatusDot v-show="isFetching" color="warning" />
       </Transition>
-      <VButton size="sm" ghost @click="enableRefetch = !enableRefetch">
+      <VButton size="sm" variant="ghost" @click="enableRefetch = !enableRefetch">
         {{ enableRefetchLabel }}
       </VButton>
-      <VButton size="sm" ghost @click="enableAutoScroll = !enableAutoScroll">
+      <VButton size="sm" variant="ghost" @click="enableAutoScroll = !enableAutoScroll">
         {{ enableAutoScrollLabel }}
       </VButton>
       <VButton @click="handleDownload">
@@ -76,5 +76,16 @@ const enableAutoScrollLabel = computed(() =>
       </VButton>
     </template>
   </VPageHeader>
-  <div id="container" style="height: 100%; border-top: 1px solid #eee" ref="container"></div>
+  <div id="container" class="log-viewer-container" ref="container"></div>
 </template>
+
+<style scoped>
+@layer halo-plugins.log-viewer {
+  .log-viewer-container {
+    box-sizing: border-box;
+    height: 100%;
+    border-top: 1px solid var(--ui-color-border);
+    background-color: var(--ui-color-surface);
+  }
+}
+</style>
