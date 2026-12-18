@@ -60,12 +60,12 @@ const enableAutoScrollLabel = computed(() =>
     </template>
     <template #actions>
       <Transition name="fade">
-        <VStatusDot v-show="isFetching" state="warning" />
+        <VStatusDot v-show="isFetching" color="warning" />
       </Transition>
-      <VButton size="sm" ghost @click="enableRefetch = !enableRefetch">
+      <VButton size="sm" variant="ghost" @click="enableRefetch = !enableRefetch">
         {{ enableRefetchLabel }}
       </VButton>
-      <VButton size="sm" ghost @click="enableAutoScroll = !enableAutoScroll">
+      <VButton size="sm" variant="ghost" @click="enableAutoScroll = !enableAutoScroll">
         {{ enableAutoScrollLabel }}
       </VButton>
       <VButton @click="handleDownload">
